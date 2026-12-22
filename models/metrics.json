@@ -1,0 +1,25 @@
+{
+  "cv_folds": 10,
+  "cv_r2_mean_log_target": 0.8913334323190633,
+  "cv_r2_std_log_target": 0.018245861953878652,
+  "holdout_test_size": 0.2,
+  "holdout_n_test": 711,
+  "holdout_mae_crore": 0.49349633956346783,
+  "holdout_r2_log_target": 0.9089064214010873,
+  "holdout_r2_crore": 0.8370041616475045,
+  "band_audit": {
+    "band_crore": 0.22,
+    "share_of_test_rows_within_band": 0.5738396624472574,
+    "median_abs_error_crore": 0.1715862407485237,
+    "p80_abs_error_crore": 0.6241954859993517,
+    "p95_abs_error_crore": 1.9620906983293458
+  },
+  "trained_with": {
+    "scikit_learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "python": "3.12.3",
+    "n_rows": 3554,
+    "model": "RandomForestRegressor(n_estimators=500, random_state=42)"
+  }
+}

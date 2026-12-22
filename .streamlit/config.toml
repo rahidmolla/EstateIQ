@@ -1,0 +1,10 @@
+[theme]
+primaryColor = "#0e7490"
+font = "sans serif"
+
+[server]
+maxUploadSize = 10
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false

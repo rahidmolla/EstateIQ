@@ -1,0 +1,45 @@
+experiment,model,r2_10fold_cv,mae_holdout_crore
+1_ordinal_only,xgboost,0.891701,0.511324
+1_ordinal_only,random forest,0.880276,0.529916
+1_ordinal_only,extra trees,0.866763,0.558832
+1_ordinal_only,gradient boosting,0.872654,0.576976
+1_ordinal_only,mlp,0.804922,0.68976
+1_ordinal_only,decision tree,0.773352,0.732735
+1_ordinal_only,svr,0.764201,0.847264
+1_ordinal_only,adaboost,0.759083,0.859999
+1_ordinal_only,ridge,0.736313,0.946339
+1_ordinal_only,linear_reg,0.73631,0.946382
+1_ordinal_only,LASSO,0.059434,1.528906
+"2_ordinal_plus_onehot(sector,age,furnishing)",extra trees,0.89503,0.466733
+"2_ordinal_plus_onehot(sector,age,furnishing)",xgboost,0.896218,0.488796
+"2_ordinal_plus_onehot(sector,age,furnishing)",random forest,0.891069,0.500622
+"2_ordinal_plus_onehot(sector,age,furnishing)",mlp,0.879159,0.548368
+"2_ordinal_plus_onehot(sector,age,furnishing)",gradient boosting,0.876766,0.569051
+"2_ordinal_plus_onehot(sector,age,furnishing)",linear_reg,0.854615,0.649673
+"2_ordinal_plus_onehot(sector,age,furnishing)",ridge,0.854673,0.65299
+"2_ordinal_plus_onehot(sector,age,furnishing)",decision tree,0.807571,0.691544
+"2_ordinal_plus_onehot(sector,age,furnishing)",adaboost,0.753009,0.81434
+"2_ordinal_plus_onehot(sector,age,furnishing)",svr,0.769741,0.834124
+"2_ordinal_plus_onehot(sector,age,furnishing)",LASSO,0.059434,1.528906
+3_onehot_plus_PCA(0.95),random forest,0.762912,0.653758
+3_onehot_plus_PCA(0.95),xgboost,0.769887,0.679862
+3_onehot_plus_PCA(0.95),extra trees,0.73956,0.700014
+3_onehot_plus_PCA(0.95),decision tree,0.696182,0.75729
+3_onehot_plus_PCA(0.95),gradient boosting,0.610604,0.987906
+3_onehot_plus_PCA(0.95),adaboost,0.315161,1.340912
+3_onehot_plus_PCA(0.95),svr,0.218073,1.361163
+3_onehot_plus_PCA(0.95),mlp,0.214025,1.417001
+3_onehot_plus_PCA(0.95),ridge,0.062252,1.526707
+3_onehot_plus_PCA(0.95),linear_reg,0.062252,1.526707
+3_onehot_plus_PCA(0.95),LASSO,0.059676,1.528739
+4_target_encoding(sector),random forest,0.900529,0.453631
+4_target_encoding(sector),extra trees,0.902299,0.457174
+4_target_encoding(sector),xgboost,0.900643,0.483409
+4_target_encoding(sector),gradient boosting,0.889074,0.50939
+4_target_encoding(sector),decision tree,0.830704,0.543814
+4_target_encoding(sector),mlp,0.852892,0.629715
+4_target_encoding(sector),adaboost,0.820024,0.681451
+4_target_encoding(sector),linear_reg,0.829522,0.713011
+4_target_encoding(sector),ridge,0.829536,0.713523
+4_target_encoding(sector),svr,0.782917,0.818851
+4_target_encoding(sector),LASSO,0.059434,1.528906

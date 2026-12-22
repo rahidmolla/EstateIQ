@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+*.key
+
+# Private uploads (resume etc.)
+private/
+*.resume.pdf
+resume.pdf
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary / intermediate artifacts
+*.tmp
+*.log
+catboost_info/
